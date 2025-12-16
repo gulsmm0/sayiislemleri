@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sayı İşlemleri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>10 Sayı Giriniz</h2>
+
+        <form onsubmit="sayiEkle(); return false;">
+            <input type="number" id="sayiInput" required>
+            <button type="submit">Ekle</button>
+        </form>
+
+        <p id="bilgi"></p>
+
+        <div class="butonlar">
+            <button onclick="enBuyuk()">En Büyük</button>
+            <button onclick="enKucuk()">En Küçük</button>
+            <button onclick="ortalama()">Ortalama</button>
+            <button onclick="ciftler()">Çift Sayılar</button>
+            <button onclick="tekler()">Tek Sayılar</button>
+        </div>
+
+        <h3>Sonuç</h3>
+        <ul id="sonuc"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
